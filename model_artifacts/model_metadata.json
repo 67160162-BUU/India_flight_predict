@@ -1,0 +1,20 @@
+{
+  "model_type": "RandomForestRegressor (Tuned Pipeline)",
+  "r2_score": 0.9756,
+  "mae": 2027.28,
+  "n_features": 9,
+  "feature_names": [
+    "airline",
+    "source_city",
+    "departure_time",
+    "stops",
+    "arrival_time",
+    "destination_city",
+    "class",
+    "duration",
+    "days_left"
+  ],
+  "target_name": "price (INR)",
+  "training_samples": 240122,
+  "test_samples": 60031
+}
