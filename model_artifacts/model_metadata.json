@@ -1,7 +1,7 @@
 {
   "model_type": "RandomForestRegressor (Tuned Pipeline)",
-  "r2_score": 0.9756,
-  "mae": 2027.28,
+  "r2_score": 0.9867,
+  "mae": 1379.4,
   "n_features": 9,
   "feature_names": [
     "airline",
